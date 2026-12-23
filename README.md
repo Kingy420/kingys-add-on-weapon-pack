@@ -72,3 +72,29 @@ SHA-256: 8805c2a4a4c42ac3bd5f8555221734eceea8cc1343d3496e65df166c4fb831c8
 ---
 
 This is a fan-made mod. It is not affiliated with or endorsed by the game's developer or publisher. No game files are included. AI was partly used to make this mod.
+
+## Screenshots
+
+![13 add-on weapons, one single install](screenshots/02.webp)
+
+![7 lightsabers](screenshots/03.webp)
+
+![Force powers](screenshots/04.webp)
+
+![Throw it](screenshots/05.webp)
+
+![It flies back](screenshots/06.webp)
+
+![6 glowing katanas](screenshots/07.webp)
+
+![One cut sets them on fire](screenshots/08.webp)
+
+![Locks onto the nearest head](screenshots/09.webp)
+
+![Own name, own model, own icon](screenshots/10.webp)
+
+![One menu, carry more](screenshots/11.webp)
+
+![The pack keeps growing](screenshots/12.webp)
+
+![Installs in under a minute](screenshots/13.webp)
