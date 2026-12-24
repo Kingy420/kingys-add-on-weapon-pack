@@ -1,6 +1,6 @@
 # Kingy's Add-On Weapon Pack (13 Add-On Weapons)
 
-**[⬇️ Download KingyysAddOnWeaponPack-v1.0.0.zip](https://github.com/Kingy420/kingys-add-on-weapon-pack/releases/latest)** · Version 1.0.0 · [Mod page](https://gta6-mods.fr/en/kingys-add-on-weapon-pack-13-add-on-weapons/) · [YouTube](https://www.youtube.com/@officialkingyy)
+**[⬇️ Download KingyysAddOnWeaponPack-v1.1.0.zip](https://github.com/Kingy420/kingys-add-on-weapon-pack/releases/latest)** · Version 1.1.0 · [Mod page](https://gta6-mods.fr/en/kingys-add-on-weapon-pack-13-add-on-weapons/) · [YouTube](https://www.youtube.com/@officialkingyy)
 
 ![Kingy's Add-On Weapon Pack (13 Add-On Weapons)](screenshots/01.webp)
 
@@ -25,6 +25,12 @@ Grand Theft Star Wars 6 v2 and Glowing Katanas v2 in one download. Your bats, po
 - 🔥 **Burning blade:** anyone you cut catches fire.
 - 🎯 **Head-hunting throw:** locks onto the nearest head and pops it.
 - 🗡️ **No magic return:** the katana stays where it lands.
+
+**What's new in v1.1.0**
+- New settings windows for the pack, the lightsabers and the katanas, for mouse and keyboard or controller. They replace the old text menus.
+- Mouse buttons can be used as keys.
+- Esc and Backspace close them without opening the pause menu.
+- Updating: close the game and run the new install.bat over the old version. Your settings and sounds stay.
 
 **Controls** (all rebindable in the menus)
 
@@ -54,7 +60,7 @@ The PC port (game version 1.0.2.1), an ASI loader with Kerosene's ViceHook (http
    - Copy your sound files out of mods\\ForceSaber\sounds before you do: the v1 uninstaller deletes that folder.
    - The installer checks for v1 and tells you if it's still there.
 3. Close the game.
-4. Extract KingyysAddOnWeaponPack-v1.0.0.zip to a normal folder (Desktop or Downloads). Don't run it from inside the zip.
+4. Extract KingyysAddOnWeaponPack-v1.1.0.zip to a normal folder (Desktop or Downloads). Don't run it from inside the zip.
 5. Double-click install.bat.
    - It finds your game and mods folders (or asks you) and installs all 13 weapons in under a minute.
    - If anything goes wrong it undoes everything and tells you what to do.
@@ -67,7 +73,7 @@ You don't need Grand Theft Star Wars 6 v2 or Glowing Katanas v2 as well: the pac
 
 YouTube: https://www.youtube.com/@officialkingyy
 
-SHA-256: 8805c2a4a4c42ac3bd5f8555221734eceea8cc1343d3496e65df166c4fb831c8
+SHA-256: ab57aa58e0d59ca1c8b557a4b4760c18bacf2eaf2920388f17c4a2159cf82b2f
 
 ---
 
